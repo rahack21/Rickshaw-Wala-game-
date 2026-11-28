@@ -1,0 +1,8 @@
+{
+  "appId": "com.rickshawwala.game",
+  "appName": "Rickshaw Wala",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0e1a12"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "rickshaw-wala",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rickshaw Wala 3D - offline auto-rickshaw driving game",
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  }
+}
